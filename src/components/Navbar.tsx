@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { useWallet } from '@/hooks/useWallet';
-import { Wallet, LogOut, LayoutDashboard, Home } from 'lucide-react';
+import { Wallet, LogOut, LayoutDashboard, Home, LineChart } from 'lucide-react';
 
 /**
  * Responsive Navigation Bar component.
@@ -36,6 +36,10 @@ export const Navbar: React.FC = () => {
               <Link href="/" className="flex items-center space-x-1 text-slate-600 hover:text-protox-primary transition-colors">
                 <Home size={18} />
                 <span>Home</span>
+              </Link>
+              <Link href="/portfolio" className="flex items-center space-x-1 text-slate-600 hover:text-protox-primary transition-colors">
+                <LineChart size={18} />
+                <span>Portfolio</span>
               </Link>
               <Link href="/dashboard" className="flex items-center space-x-1 text-slate-600 hover:text-protox-primary transition-colors">
                 <LayoutDashboard size={18} />
